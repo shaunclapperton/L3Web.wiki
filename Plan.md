@@ -1,2 +1,2 @@
-Product-Beanies
-Theme-
+Product-Beanies,
+Theme- xtreme winter beanies
