@@ -1,0 +1,3 @@
+# Checkout bug- I had a bug in my checkout page which was fixed. This bug stopped items from being deleted out of the cart when the delete button was pressed. This bug occured because in my javascript page i was using 'items' instead of 'cartItems' this took a while to realise but once it was fixed the cat run smoothly and the items were being deleted as expected.
+
+# Cart bug- i had an issue with my cart number not increasing when the items were added. This took a while to fix but it was because the function was placed inside of another function which confused the program and stopped it from running smoothly. To fix this the function was simply moved down from the other function and then the code began to run smoothly.
